@@ -4,19 +4,17 @@ using namespace std;
 int main()
 {
 	// variables need to be defined before they are used
-	string fname, lname;
-	string msg;
+	string fname, lname, msg;
 
 	// input phase
-	cout << "Enter the first name: ";
+	cout << "Enter your first name: ";
 	cin >> fname;
-	cout << "Enter last name: ";
+	cout << "Enter your last name: ";
 	cin >> lname;
 
-	msg = "Hello " + fname + " " + lname;
+	msg = "Hello " + fname + ' ' + lname;
 
+	// output phase
 	cout << msg << endl;
-
 	return 0;
-
 }
