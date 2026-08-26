@@ -12,7 +12,7 @@ int main()
 	cout << "Enter your last name: ";
 	cin >> lname;
 
-	msg = "Hello " + fname + ' ' + lname;
+	msg = "Hello " + lname;
 
 	// output phase
 	cout << msg << endl;
