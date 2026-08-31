@@ -5,7 +5,6 @@ int main() {
 
     // define variables
     int num1, num2, num3, sum;
-    float score;
 
     // input phase
     cout << "Enter one integer: ";
@@ -15,6 +14,7 @@ int main() {
     cout << "Enter a third integer to multiply: ";
     cin >> num3;
 
+    // processing phase
     sum = (num1 + num2) * num3;
 
     // output phase
