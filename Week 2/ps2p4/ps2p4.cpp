@@ -1,10 +1,13 @@
 #include <iostream>
+#include <iomanip>
 using namespace std;
 
 int main() {
 
     // variables
-    int credits, tuition;
+    float credits, tuition;
+    const float tuitionRate = 250.0f;
+    const float labFee = 100.0f;
     string lname;
 
     // input
@@ -12,9 +15,10 @@ int main() {
     cin >> lname >> credits;
 
     // process
-    tuition = (credits * 250) + 100;
+    tuition = (credits * tuitionRate) + labFee;
 
     // output
-    cout << "The tuition for " << lname << " is: $" << tuition << endl;
+    cout << setprecision(2) << fixed;
+    cout << "The tuition owed for " << lname << " is: $" << tuition << endl;
     return 0;
 }
