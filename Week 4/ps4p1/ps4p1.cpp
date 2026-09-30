@@ -1,4 +1,3 @@
-//1.	Allow a user to enter a quantity of an item.  If the quantity is greater than or equal to 1000, the unit price should be $3.00. For quantities under 1000 the unit price is $5.00. Compute extended price to be quantity x unit price. Compute tax to be 7% of the extended price. The total is computed as extended price plus the tax. Display the quantity, unit price, extended price, tax and total.
 #include <iostream>
 #include <iomanip>
 using namespace std;
