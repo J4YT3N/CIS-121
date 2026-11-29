@@ -1,0 +1,10 @@
+John Doe 4.0
+Jane Doe 3.68
+John Smith 4.52
+Jane Smith 2.15
+Joe Schmoe 1.67
+A. Other 3.36
+Jayden Dominguez 3.49
+Alan Smithee 2.55
+Immer Torres 3.78
+George Spelvin 2.22

@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/jayden/Code/CIS-121/Week 8/psp8p2/psp8p2'
+relocations:     []
+...
